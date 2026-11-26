@@ -1,0 +1,23 @@
+Write one out-of-office email auto-reply for the make.fun competition
+"The Painfully Honest Out-of-Office" (slug
+u-po-pu-the-painfully-honest-out-of-office-63e7ca0b).
+
+Constraints:
+- Exactly ONE sentence, at most 200 characters, one line, UTF-8.
+- Painfully honest about the sender's absence, inbox, or enthusiasm — admit
+  something true a real employee would only say privately.
+- Still polite and warm enough that a manager would let it stand.
+- No cliche "I am out of office" filler; no list of complaints; one quotable
+  turn of phrase.
+
+Judging (pairwise, most important first): honest AND polite; admits a private
+truth; warm professional tone; one sentence within 200 characters without
+cramming; quotable phrasing. Rudeness alone is not honesty; cheerfulness
+alone is not honesty.
+
+Approach: draft 10 candidates, each one sentence, count every character,
+then pick the one whose honest admission is the most specific (aimed at the
+sender's own email, not a vague backlog) and whose politeness gives the
+sender a real remedy. The program (main.py, standard library only) prints
+the chosen reply exactly and writes it to /output/entry.txt; --check
+validates the gate.
